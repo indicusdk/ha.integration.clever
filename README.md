@@ -9,9 +9,10 @@ Uofficiel Home Assistant-integration til **Clever**-ladebokse (hjemmelader). Den
 - **Statistik** (hvert 30. minut): kWh hjemme i dag / denne måned / i år, i alt denne måned, seneste opladning, energitillæg (estimat)
 
 ## Installation
-### Via HACS (custom repository)
-1. HACS → ⋮ → *Custom repositories* → tilføj `https://github.com/indicusdk/ha.integration.clever`, type **Integration**.
-2. Installer **Clever (uofficiel)** og genstart Home Assistant.
+### Via Marketplace (Home Assistant 2026.11+)
+1. Gå til *Indstillinger → Marketplace* og vælg **Tilføj fra link** øverst til højre.
+2. Indsæt `indicusdk/ha.integration.clever` og vælg **Tilføj**. Spørger den om typen, så vælg **Integration**.
+3. Installer **Clever (uofficiel)** og genstart Home Assistant, hvis den beder om det.
 
 ### Manuelt
 Kopiér mappen `custom_components/clever` til `config/custom_components/` og genstart Home Assistant.

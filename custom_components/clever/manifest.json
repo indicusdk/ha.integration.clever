@@ -4,9 +4,10 @@
   "codeowners": [],
   "config_flow": true,
   "dependencies": [],
-  "documentation": "https://clever.dk",
+  "documentation": "https://github.com/indicusdk/ha.integration.clever",
   "integration_type": "device",
   "iot_class": "cloud_polling",
   "requirements": [],
-  "version": "0.5.0"
+  "version": "0.5.0",
+  "issue_tracker": "https://github.com/indicusdk/ha.integration.clever/issues"
 }
