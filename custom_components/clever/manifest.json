@@ -1,0 +1,12 @@
+{
+  "domain": "clever",
+  "name": "Clever (uofficiel)",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://clever.dk",
+  "integration_type": "device",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "0.5.0"
+}

@@ -1,0 +1,117 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Clever",
+        "description": "Log ind med den mail og adgangskode, du bruger i Clever-appen.",
+        "data": {
+          "email": "Mail",
+          "password": "Adgangskode"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Clever-login udløbet",
+        "description": "Indtast adgangskoden til {email} igen.",
+        "data": {
+          "password": "Adgangskode"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Forkert mail eller adgangskode.",
+      "cannot_connect": "Kunne ikke få forbindelse til Clever (se loggen).",
+      "unknown": "Uventet fejl, se loggen."
+    },
+    "abort": {
+      "already_configured": "Kontoen er allerede sat op.",
+      "no_charger": "Der blev ikke fundet nogen ladeboks på kontoen.",
+      "reauth_successful": "Login opdateret."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Status"
+      },
+      "session_energy": {
+        "name": "Energi denne opladning"
+      },
+      "soc": {
+        "name": "Bilens batteri"
+      },
+      "session_started": {
+        "name": "Opladning startet"
+      },
+      "postponed_until": {
+        "name": "Smart opladning venter til"
+      },
+      "kwh_month_home": {
+        "name": "Hjemme denne måned"
+      },
+      "kwh_month_total": {
+        "name": "I alt denne måned"
+      },
+      "kwh_year_home": {
+        "name": "Hjemme i år"
+      },
+      "last_charge": {
+        "name": "Seneste opladning"
+      },
+      "last_charge_kwh": {
+        "name": "Seneste opladning energi"
+      },
+      "energitillaeg": {
+        "name": "Energitillæg (estimat)"
+      },
+      "expected_finish": {
+        "name": "Forventet færdig"
+      },
+      "status_message": {
+        "name": "Statusbesked"
+      }
+    },
+    "binary_sensor": {
+      "connected": {
+        "name": "Bil tilsluttet"
+      },
+      "boosted": {
+        "name": "Boost aktiv"
+      },
+      "smart_charging": {
+        "name": "Smart opladning"
+      },
+      "charging": {
+        "name": "Lader nu"
+      }
+    },
+    "button": {
+      "boost": {
+        "name": "Boost (lad nu)"
+      },
+      "timed_boost": {
+        "name": "Boost 30 min"
+      },
+      "unboost": {
+        "name": "Stop boost"
+      }
+    },
+    "switch": {
+      "preheat": {
+        "name": "Klimastart"
+      },
+      "smart_charging_switch": {
+        "name": "Smart opladning"
+      }
+    },
+    "number": {
+      "power_required": {
+        "name": "kWh pr. opladning"
+      }
+    },
+    "time": {
+      "departure_time": {
+        "name": "Klar til"
+      }
+    }
+  }
+}

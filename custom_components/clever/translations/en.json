@@ -1,0 +1,117 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Clever",
+        "description": "Log in with the email and password you use in the Clever app.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Clever login expired",
+        "description": "Enter the password for {email} again.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Wrong email or password.",
+      "cannot_connect": "Could not reach Clever (see log).",
+      "unknown": "Unexpected error, see log."
+    },
+    "abort": {
+      "already_configured": "Account already configured.",
+      "no_charger": "No home charger found on the account.",
+      "reauth_successful": "Login updated."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Status"
+      },
+      "session_energy": {
+        "name": "Session energy"
+      },
+      "soc": {
+        "name": "Car battery"
+      },
+      "session_started": {
+        "name": "Session started"
+      },
+      "postponed_until": {
+        "name": "Smart charging postponed until"
+      },
+      "kwh_month_home": {
+        "name": "Home this month"
+      },
+      "kwh_month_total": {
+        "name": "Total this month"
+      },
+      "kwh_year_home": {
+        "name": "Home this year"
+      },
+      "last_charge": {
+        "name": "Last charge"
+      },
+      "last_charge_kwh": {
+        "name": "Last charge energy"
+      },
+      "energitillaeg": {
+        "name": "Energy surcharge (estimate)"
+      },
+      "expected_finish": {
+        "name": "Expected finish"
+      },
+      "status_message": {
+        "name": "Status message"
+      }
+    },
+    "binary_sensor": {
+      "connected": {
+        "name": "Car connected"
+      },
+      "boosted": {
+        "name": "Boost active"
+      },
+      "smart_charging": {
+        "name": "Smart charging"
+      },
+      "charging": {
+        "name": "Charging"
+      }
+    },
+    "button": {
+      "boost": {
+        "name": "Boost (charge now)"
+      },
+      "timed_boost": {
+        "name": "Boost 30 min"
+      },
+      "unboost": {
+        "name": "Stop boost"
+      }
+    },
+    "switch": {
+      "preheat": {
+        "name": "Preheat"
+      },
+      "smart_charging_switch": {
+        "name": "Smart charging"
+      }
+    },
+    "number": {
+      "power_required": {
+        "name": "kWh per charge"
+      }
+    },
+    "time": {
+      "departure_time": {
+        "name": "Ready by"
+      }
+    }
+  }
+}
