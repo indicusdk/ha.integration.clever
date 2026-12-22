@@ -22,8 +22,3 @@ Kopiér mappen `custom_components/clever` til `config/custom_components/` og gen
 
 ## Ændringer
 - **0.5.0** – live-status hvert 15. sek., vælger altid den nyeste opladning og læser begge live-samlinger, nye sensorer *Lader nu* og *Statusbesked*, bedre boost-genkendelse.
-
-## Kreditering
-Live-status-forbedringerne bygger på idéer og kode fra [ham-der-udvikleren/clever-home-assistant](https://github.com/ham-der-udvikleren/clever-home-assistant) (MIT) – se `custom_components/clever/NOTICE.md`.
-
-*Ikke tilknyttet eller godkendt af Clever A/S.*
